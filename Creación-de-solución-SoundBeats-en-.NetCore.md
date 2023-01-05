@@ -117,6 +117,8 @@ Los siguientes pasos los debe ejecutar desde consola de Windows o bash de Linux/
 
 ### Paquetes para proyecto Api
 
+* Paquetes de EntityFramework y conectores de BD
+
     ```console
     dotnet add src\SoundBeats.Api\SoundBeats.Api.csproj package Microsoft.EntityFrameworkCore
     dotnet add src\SoundBeats.Api\SoundBeats.Api.csproj package Microsoft.EntityFrameworkCore.Tools
