@@ -124,8 +124,8 @@ Los siguientes pasos los debe ejecutar desde consola de Windows o bash de Linux/
     dotnet add src\SoundBeats.Api\SoundBeats.Api.csproj package Microsoft.EntityFrameworkCore.Tools
     dotnet add src\SoundBeats.Api\SoundBeats.Api.csproj package Microsoft.EntityFrameworkCore.Design
 
-    dotnet add src\SoundBeats.Infrastructure\SoundBeats.Infrastructure.csproj package Microsoft.EntityFrameworkCore.SqlServer --version 7.0.1
-    dotnet add src\SoundBeats.Infrastructure\SoundBeats.Infrastructure.csproj package Pomelo.EntityFrameworkCore.MySql --version 7.0.0-silver.1
+    dotnet add src\SoundBeats.Api\SoundBeats.Api.csproj package Microsoft.EntityFrameworkCore.SqlServer --version 7.0.1
+    dotnet add src\SoundBeats.Api\SoundBeats.Api.csproj package Pomelo.EntityFrameworkCore.MySql --version 7.0.0-silver.1
     dotnet add src\SoundBeats.Api\SoundBeats.Api.csproj package Microsoft.EntityFrameworkCore.Sqlite --version 7.0.1
 
     ```
