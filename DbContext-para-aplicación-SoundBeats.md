@@ -2,6 +2,16 @@
 
 1. Abra el archivo appsettings.json del proyecto _**SoundBeats.Api**_ y agregue el siguiente código en la línea 2
 
+* Para MS SqlServer
+
+```javascript
+  "ConnectionStrings": {
+    "SoundBeatsConnection": "Data Source=yourLocalServerPath;Initial Catalog=SoundBeats;Persist Security Info=True;User ID=yourUser;Password=yourPassword;Connection Timeout=3;Encrypt=False"
+  },
+```
+
+* Para MySql
+
 ```javascript
   "ConnectionStrings": {
     "SoundBeatsConnection": "Server=localhost;Port=3306;Database=soundbeats;Uid=root;Pwd=mysqlserver;"
