@@ -51,6 +51,18 @@ namespace SoundBeats.Infrastructure.Data
         public DbSet<Genre> Genres { get; set; }
         public DbSet<Song> Songs { get; set; }
         public DbSet<SongReview> SongReviews { get; set; }
+
+        protected override void OnModelCreating(ModelBuilder modelBuilder)
+        {
+            // Singularize table name
+            foreach (IMutableEntityType entity in modelBuilder.Model.GetEntityTypes())
+            {
+                if (entity.BaseType == null)
+                {
+                    entity.SetTableName(entity.DisplayName());
+                }
+            }
+        }
     }
 }
 ```
